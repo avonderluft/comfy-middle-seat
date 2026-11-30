@@ -230,6 +230,9 @@ ar:
             create: إنشاء مقتطف جديد
             cancel: إلغاء
             update: تحديث مقتطف
+          usage:
+            no_references: لم يُعثر على أي مراجع.
+            incomplete: قد تكون قائمة استخدامات المقتطف غير مكتملة.
 
         revisions:
           reverted: محتوى عاد

@@ -230,6 +230,9 @@ zh-CN:
             create: 创建片段
             cancel: 取消
             update: 更新片段
+          usage:
+            no_references: 未找到引用。
+            incomplete: 片段的引用列表可能不完整。
 
         revisions:
           reverted: 内容恢复成功

@@ -230,6 +230,9 @@ nl:
             create: Snippet Aanmaken
             cancel: Annuleren
             update: Snippet Bijwerken
+          usage:
+            no_references: Geen verwijzingen gevonden.
+            incomplete: De lijst met verwijzingen naar het snippet is mogelijk onvolledig.
 
         revisions:
           reverted: Content teruggezet

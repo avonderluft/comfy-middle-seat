@@ -230,6 +230,9 @@ pl:
             create: Utwórz snippet
             cancel: Anuluj
             update: Uaktualnij snippet
+          usage:
+            no_references: Nie znaleziono odwołań.
+            incomplete: Lista odwołań do snippeta może być niepełna.
 
         revisions:
           reverted: Zawartość została przywrócona

@@ -4,6 +4,12 @@
 
 .page-header
   %h2= t('.title')
+  - if @snippet_usage
+    - sources = @snippet_usage[:sources_by_id].fetch(@snippet.id, [])
+    - if sources.present? || @snippet_usage[:complete]
+      %p.text-break.mb-2= render 'usage', sources: sources
+    - unless @snippet_usage[:complete]
+      %p.small.text-muted= t('comfy.admin.cms.snippets.usage.incomplete')
 
 = comfy_form_with model: @snippet, scope: :snippet, url: {action: :update} do |form|
   = render form

@@ -230,6 +230,9 @@ ja:
             create: スニペットを作成
             cancel: キャンセル
             update: スニペットを更新
+          usage:
+            no_references: 参照元が見つかりません。
+            incomplete: スニペットの使用箇所がすべて表示されていない可能性があります。
 
         revisions:
           reverted: コンテンツが元に戻りました

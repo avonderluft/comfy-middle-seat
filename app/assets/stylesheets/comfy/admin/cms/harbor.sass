@@ -85,6 +85,10 @@ body#comfy
           color: $gray-600
       li.sortable-ghost > .row, li.sortable-chosen > .row, &:not(.sortable-active) > li > .row:hover
         background-color: $harbor-tint
+      li.snippet-unused > .row
+        background-color: theme-color-level("warning", $alert-bg-level)
+      &:not(.sortable-active) > li.snippet-unused > .row:hover
+        background-color: theme-color-level("warning", $alert-border-level)
 
   #cms-right
     .box

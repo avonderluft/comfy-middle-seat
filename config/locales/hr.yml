@@ -230,6 +230,9 @@ hr:
             create: Kreiraj isječak
             cancel: Otkaži
             update: Ažuriraj isječak
+          usage:
+            no_references: Nisu pronađene reference.
+            incomplete: Popis referenci na isječak možda nije potpun.
 
         revisions:
           reverted: Sadržaj je poništen

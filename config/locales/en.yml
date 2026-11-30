@@ -230,6 +230,9 @@ en:
             create: Create Snippet
             cancel: Cancel
             update: Update Snippet
+          usage:
+            no_references: No references found.
+            incomplete: Snippet usage may be incomplete.
 
         revisions:
           reverted: Content Reverted

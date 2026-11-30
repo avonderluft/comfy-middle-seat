@@ -230,6 +230,9 @@ cs:
             create: Vytvořit úryvek
             cancel: Zrušit
             update: Upravit úryvek
+          usage:
+            no_references: Nebyly nalezeny žádné odkazy.
+            incomplete: Přehled použití úryvku nemusí být úplný.
 
         revisions:
           reverted: Obsah byl obnoven

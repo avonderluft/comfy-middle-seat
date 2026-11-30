@@ -230,6 +230,9 @@ pt-BR:
             create: Criar Fragmento
             cancel: Cancelar
             update: Atualizar Fragmento
+          usage:
+            no_references: Nenhuma referência encontrada.
+            incomplete: A lista de referências ao fragmento pode estar incompleta.
 
         revisions:
           reverted: Conteúdo revertido com sucesso.

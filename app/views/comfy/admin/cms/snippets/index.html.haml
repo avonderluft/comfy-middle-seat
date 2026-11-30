@@ -7,25 +7,33 @@
 
 = comfy_admin_partial "comfy/admin/cms/partials/snippets_before"
 
+- if @snippet_usage && !@snippet_usage[:complete]
+  %p.small.text-muted= t('comfy.admin.cms.snippets.usage.incomplete')
+
 %ul.list.sortable
   - @snippets.each do |snippet|
-    %li{data: {id: snippet.id}}
+    - sources = @snippet_usage&.dig(:sources_by_id, snippet.id)
+    - unused = @snippet_usage&.dig(:complete) && sources.blank?
+    %li{class: ('snippet-unused' if unused), data: {id: snippet.id}}
       .row
-        .col-md-6.item
+        .col-12.col-md.item
           .item-controls.d-none.d-lg-block
-            - if !params[:categories].present? && @site.snippets.count > 1
+            - if !params[:categories].present? && @snippets.size > 1
               .dragger
                 %i.fas.fa-bars
-          .item-content
+          .item-content.text-break
             .item-title
               = link_to snippet.label, edit_comfy_admin_cms_site_snippet_path(@site, snippet)
-            .item-meta
-              = snippet.identifier
+              %span.item-meta.ml-2= snippet.identifier
+              - if unused
+                %span.sr-only= t('comfy.admin.cms.snippets.usage.no_references')
+              - if snippet.categories.present?
+                %span.item-categories.ml-2
+                  = render "comfy/admin/cms/categories/categories", object: snippet
+            - if sources.present?
+              = render 'usage', sources: sources
 
-        .col-md-2.item-categories.d-flex.align-items-center
-          = render "comfy/admin/cms/categories/categories", object: snippet
-
-        .col-md-4.d-flex.align-items-center.justify-content-md-end
+        .col-12.col-md-auto.d-flex.align-items-center.justify-content-md-end
           .btn-group.btn-group-sm
             = link_to t('.edit'), edit_comfy_admin_cms_site_snippet_path(@site, snippet), class: 'btn btn-outline-secondary'
             = link_to t('.delete'), comfy_admin_cms_site_snippet_path(@site, snippet), method: :delete, data: {confirm: t('.are_you_sure')}, class: 'btn btn-danger'

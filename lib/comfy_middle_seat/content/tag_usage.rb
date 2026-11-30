@@ -8,12 +8,15 @@ class ComfyMiddleSeat::Content::TagUsage
     'render_partial' => 'partial',
     'helper' => 'helper',
     'template' => 'template',
-    'render_template' => 'template'
+    'render_template' => 'template',
+    'snippet' => 'snippet'
   }.freeze
+  ALLOWLIST_KINDS = %w[partial helper template].freeze
 
-  def initialize(sites: nil, scope: nil)
+  def initialize(sites: nil, scope: nil, kinds: ALLOWLIST_KINDS)
     @sites = sites || Comfy::Cms::Site.all
     @scope = scope || (sites.nil? ? 'all_sites' : 'selected_sites')
+    @kinds = KINDS.select { |_tag, kind| kinds.include?(kind) }
   end
 
   def call
@@ -21,7 +24,7 @@ class ComfyMiddleSeat::Content::TagUsage
     @entries = {}
     @warnings = []
     @source_count = 0
-    @allowlists = %w[partial helper template].to_h do |kind|
+    @allowlists = (@kinds.values & ALLOWLIST_KINDS).to_h do |kind|
       allowed = ComfyMiddleSeat.config.public_send("allowed_#{kind}s")
       next [kind, nil] unless allowed.is_a?(Array)
 
@@ -91,7 +94,7 @@ private
   def scan(content, source)
     @source_count += 1
     @renderer.tokenize(content).each do |token|
-      next unless token.is_a?(Hash) && (kind = KINDS[token[:tag_class]])
+      next unless token.is_a?(Hash) && (kind = @kinds[token[:tag_class]])
 
       scan_token(token, kind, source)
     end
@@ -113,6 +116,8 @@ private
   end
 
   def status(kind, name)
+    return unless @allowlists.key?(kind)
+
     if (allowed = @allowlists[kind])
       allowed.include?(name) ? 'explicitly_allowed' : 'blocked'
     elsif kind == 'helper' && ComfyMiddleSeat::Content::Tags::Helper::BLACKLIST.include?(name)

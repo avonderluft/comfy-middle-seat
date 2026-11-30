@@ -12,6 +12,10 @@ This changelog follows the project's lineage: **Comfortable Mexican Sofa → Com
 
 ## [Unreleased]
 
+### Added
+
+- Link to layouts, pages, and snippets that use each snippet.
+
 ### Changed
 
 - Keep Rails 7.2 compatibility checks required, with dependency audit failures shown as warnings.

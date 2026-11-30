@@ -230,6 +230,9 @@ gr:
             create: Δημιουργία Snippet
             cancel: Ακύρωση
             update: Ενημέρωση Snippet
+          usage:
+            no_references: Δεν βρέθηκαν αναφορές.
+            incomplete: Η λίστα αναφορών στο Snippet ενδέχεται να μην είναι πλήρης.
 
         revisions:
           reverted: Το περιεχόμενο επαναφέρθηκε

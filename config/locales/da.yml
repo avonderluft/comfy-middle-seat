@@ -230,6 +230,9 @@ da:
             create: Opret snippet
             cancel: Annuller
             update: Opdater snippet
+          usage:
+            no_references: Ingen referencer fundet.
+            incomplete: Oversigten over brug af denne snippet kan være ufuldstændig.
 
         revisions:
           reverted: Indhold gendannet

@@ -230,6 +230,9 @@ de:
             create: Schnipsel erstellen
             cancel: Abbrechen
             update: Schnipsel speichern
+          usage:
+            no_references: Keine Verweise gefunden.
+            incomplete: Die Liste der Verweise auf den Schnipsel könnte unvollständig sein.
 
         revisions:
           reverted: Inhalt wurde aus gewählter Version wiederhergestellt

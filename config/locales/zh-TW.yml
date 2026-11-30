@@ -230,6 +230,9 @@ zh-TW:
             create: 創建片段
             cancel: 取消
             update: 更新片段
+          usage:
+            no_references: 找不到任何參照。
+            incomplete: 片段的參照清單可能不完整。
 
         revisions:
           reverted: 內容恢復成功

@@ -230,6 +230,9 @@ fr:
             create: Créer le fragment
             cancel: Annuler
             update: Modifier le fragment
+          usage:
+            no_references: Aucune référence trouvée.
+            incomplete: La liste des références au fragment peut être incomplète.
 
         revisions:
           reverted: Contenu restauré

@@ -230,6 +230,9 @@ ca:
             create: Crear el fragment
             cancel: Cancel·la
             update: Actualitza el fragment
+          usage:
+            no_references: No s'ha trobat cap referència.
+            incomplete: La llista d'usos del fragment pot ser incompleta.
 
         revisions:
           reverted: S'ha revertit el contingut

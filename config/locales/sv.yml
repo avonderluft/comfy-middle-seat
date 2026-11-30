@@ -230,6 +230,9 @@ sv:
             create: Skapa Snippet
             cancel: Avbryt
             update: Uppdatera Snippet
+          usage:
+            no_references: Inga referenser hittades.
+            incomplete: Listan över var denna snippet används kan vara ofullständig.
 
         revisions:
           reverted: Innehåll återställt

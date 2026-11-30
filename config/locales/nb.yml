@@ -230,6 +230,9 @@ nb:
             create: Oprett snutt
             cancel: Cancel
             update: Endre snutt
+          usage:
+            no_references: Fant ingen referanser.
+            incomplete: Listen over referanser til snutten kan være ufullstendig.
 
         revisions:
           reverted: Innhold tilbakeført

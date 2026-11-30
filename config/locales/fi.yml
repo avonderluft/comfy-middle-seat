@@ -230,6 +230,9 @@ fi:
             create: Luo koodileike
             cancel: Peru
             update: Päivitä koodileike
+          usage:
+            no_references: Viittauksia ei löytynyt.
+            incomplete: Luettelo koodileikkeen käyttöpaikoista voi olla puutteellinen.
 
         revisions:
           reverted: Aiempi sisältö on palautettu

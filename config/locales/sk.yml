@@ -230,6 +230,9 @@ sk:
             create: Vytvoriť fragment
             cancel: Zrušiť
             update: Upraviť fragment
+          usage:
+            no_references: Nenašli sa žiadne odkazy.
+            incomplete: Prehľad použitia fragmentu nemusí byť úplný.
 
         revisions:
           reverted: Obsah bol obnovený

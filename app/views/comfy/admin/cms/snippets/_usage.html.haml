@@ -1,0 +1,8 @@
+%small.snippet-usage.text-muted.d-block
+  - if sources.empty?
+    = t('comfy.admin.cms.snippets.usage.no_references')
+  - else
+    - sources.group_by { |source| source[:type] }.each do |type, group|
+      %span.snippet-usage-group.mr-2{data: {source_type: type}}
+        = "#{t("comfy.admin.cms.base.#{type.pluralize}")}:"
+        = safe_join(group.map { |source| link_to(source[:identifier], tag_usage_source_path(source)) }, ', ')

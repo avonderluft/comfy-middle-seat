@@ -5,6 +5,8 @@ class Comfy::Admin::Cms::SnippetsController < Comfy::Admin::Cms::BaseController
 
   self.reorder_action_resource = ::Comfy::Cms::Snippet
 
+  helper Comfy::Admin::Cms::TagUsageHelper
+
   before_action :build_snippet, only: %i[new create]
   before_action :load_snippet,  only: %i[edit update destroy]
   before_action :authorize
@@ -13,6 +15,7 @@ class Comfy::Admin::Cms::SnippetsController < Comfy::Admin::Cms::BaseController
     return redirect_to action: :new if @site.snippets.none?
 
     @snippets = @site.snippets.includes(:categories).for_category(params[:categories]).order(:position)
+    load_snippet_usage(@snippets)
   end
 
   def new
@@ -21,6 +24,7 @@ class Comfy::Admin::Cms::SnippetsController < Comfy::Admin::Cms::BaseController
 
   def edit
     @snippet.attributes = snippet_params
+    load_snippet_usage([@snippet])
   end
 
   def create
@@ -38,6 +42,7 @@ class Comfy::Admin::Cms::SnippetsController < Comfy::Admin::Cms::BaseController
     redirect_to action: :edit, id: @snippet
   rescue ActiveRecord::RecordInvalid
     flash.now[:danger] = I18n.t('comfy.admin.cms.snippets.update_failure')
+    load_snippet_usage([@snippet])
     render action: :edit
   end
 
@@ -48,6 +53,10 @@ class Comfy::Admin::Cms::SnippetsController < Comfy::Admin::Cms::BaseController
   end
 
 protected
+
+  def load_snippet_usage(snippets)
+    @snippet_usage = ComfyMiddleSeat::Content::SnippetUsage.new(site: @site, snippets: snippets).call
+  end
 
   def build_snippet
     @snippet = @site.snippets.new(snippet_params)

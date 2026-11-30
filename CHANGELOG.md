@@ -12,12 +12,17 @@ This changelog follows the project's lineage: **Comfortable Mexican Sofa → Com
 
 ## [Unreleased]
 
+## [v4.7.0] - 2026-11-29
+
 ### Added
 
-- Link to layouts, pages, and snippets that use each snippet.
+- Link to snippet uses from the snippet index and edit pages.
+- Highlight unused snippets on the index.
+- Compare revisions in split or unified views, collapse unchanged lines, and jump between changes.
 
 ### Changed
 
+- Show the selected revision number on the restore button.
 - Keep Rails 7.2 compatibility checks required, with dependency audit failures shown as warnings.
 - Keep dependency audits required on Rails 8.0 and 8.1.
 
@@ -314,7 +319,8 @@ First release of `comfortable_media_surfer`. This new gem is a revival of [Comfo
 
 - Rebranded **ComfortableMexicanSofa** as **ComfortableMediaSurfer** in order to publish new gem (database table names and schema have not changed).
 
-[Unreleased]: https://github.com/avonderluft/comfy-middle-seat/compare/v4.6.0...master
+[Unreleased]: https://github.com/avonderluft/comfy-middle-seat/compare/v4.7.0...master
+[v4.7.0]: https://github.com/avonderluft/comfy-middle-seat/compare/v4.6.0...v4.7.0
 [v4.6.0]: https://github.com/avonderluft/comfy-middle-seat/compare/v4.5.0...v4.6.0
 [v4.5.0]: https://github.com/avonderluft/comfy-middle-seat/compare/v4.4.0...v4.5.0
 [v4.4.0]: https://github.com/avonderluft/comfy-middle-seat/compare/v4.3.0...v4.4.0

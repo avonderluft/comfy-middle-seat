@@ -12,6 +12,14 @@ This changelog follows the project's lineage: **Comfortable Mexican Sofa → Com
 
 ## [Unreleased]
 
+## [v4.7.1] - 2026-12-23
+
+### Security
+
+- Require `image_processing` 2.3.1 or later for image-processing security fixes.
+
+**Upgrading:** Remove any `image_processing` 1.x pin from your application's Gemfile or update it to `>= 2.3.1` before bundling.
+
 ## [v4.7.0] - 2026-11-29
 
 ### Added
@@ -319,7 +327,8 @@ First release of `comfortable_media_surfer`. This new gem is a revival of [Comfo
 
 - Rebranded **ComfortableMexicanSofa** as **ComfortableMediaSurfer** in order to publish new gem (database table names and schema have not changed).
 
-[Unreleased]: https://github.com/avonderluft/comfy-middle-seat/compare/v4.7.0...master
+[Unreleased]: https://github.com/avonderluft/comfy-middle-seat/compare/v4.7.1...master
+[v4.7.1]: https://github.com/avonderluft/comfy-middle-seat/compare/v4.7.0...v4.7.1
 [v4.7.0]: https://github.com/avonderluft/comfy-middle-seat/compare/v4.6.0...v4.7.0
 [v4.6.0]: https://github.com/avonderluft/comfy-middle-seat/compare/v4.5.0...v4.6.0
 [v4.5.0]: https://github.com/avonderluft/comfy-middle-seat/compare/v4.4.0...v4.5.0

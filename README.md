@@ -59,6 +59,8 @@ Add the gem to your Rails application's `Gemfile`:
 gem "comfy_middle_seat", "~> 4.0"
 ```
 
+Comfy Middle Seat requires `image_processing` 2.3.1 or later. If your application Gemfile has an explicit `image_processing` pin (Rails 8.1's generated Gemfile uses `~> 1.2`), remove that line or change it to `gem "image_processing", ">= 2.3.1"` before bundling. If your application uses Vips, keep `ruby-vips` in your application Gemfile; it is only a CMS test dependency here.
+
 Install the gem and generate the CMS:
 
 ```sh

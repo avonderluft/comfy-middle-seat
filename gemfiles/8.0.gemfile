@@ -10,7 +10,7 @@ gem 'rails', '~> 8.0.1'
 group :development, :test do
   gem 'autoprefixer-rails', '~> 10.4.16.0'
   gem 'byebug',             '~> 11.1.0', platforms: %i[mri mingw x64_mingw]
-  gem 'image_processing',   '>= 1.12.0'
+  gem 'image_processing',   '>= 2.3.1'
   gem 'propshaft',          '~> 1.1.0'
   gem 'sqlite3',            '>= 2.1'
 end
@@ -29,8 +29,9 @@ group :test do
   gem 'parallel_tests', '~> 5.7', require: false
   gem 'puma'
   gem 'rails-controller-testing', '~> 1.0.5'
-  gem 'rubocop',                  '~> 1.81.1', require: false
+  gem 'rubocop', '~> 1.81.1', require: false
   gem 'rubocop-minitest'
   gem 'rubocop-rails'
+  gem 'ruby-vips', require: false
   gem 'simplecov', '~> 0.22.0', require: false
 end

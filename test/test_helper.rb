@@ -244,7 +244,7 @@ class ApplicationSystemTestCase < ActionDispatch::SystemTestCase
       app,
       window_size: [1200, 800],
       browser_options: {},
-      process_timeout: 10,
+      process_timeout: 30,
       inspector: !headless,
       headless: headless
     )

@@ -25,9 +25,9 @@ end
 
 group :test do
   gem 'brakeman'
-  gem 'bundler-audit',            '~> 0.9.1'
-  gem 'coveralls_reborn',         require: false
-  gem 'cuprite',                  '>= 0.15'
+  gem 'bundler-audit', '~> 0.9.1'
+  gem 'coveralls_reborn', '~> 1.0', require: false
+  gem 'cuprite', '>= 0.15'
   gem 'diffy'
   gem 'equivalent-xml',           '~> 0.6.0'
   gem 'minitest',                 '< 6.0.0'
@@ -41,5 +41,5 @@ group :test do
   gem 'rubocop-minitest'
   gem 'rubocop-rails'
   gem 'ruby-vips', require: false
-  gem 'simplecov', '~> 0.22.0', require: false
+  gem 'simplecov', '~> 1.3', '>= 1.3.3', require: false
 end

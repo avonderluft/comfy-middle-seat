@@ -20,11 +20,11 @@ unless ENV['SKIP_COV']
   end
 
   SimpleCov.start 'rails' do
-    add_filter 'lib/tasks'
-    add_filter 'lib/generators'
-    add_filter 'lib/comfy_middle_seat/engine'
-    add_filter 'lib/comfy_middle_seat/routing' # TODO: add comprehensive tests for routes
-    add_filter 'lib/comfy_middle_seat/version'
+    skip 'lib/tasks'
+    skip 'lib/generators'
+    skip 'lib/comfy_middle_seat/engine'
+    skip 'lib/comfy_middle_seat/routing' # TODO: add comprehensive tests for routes
+    skip 'lib/comfy_middle_seat/version'
   end
 end
 

@@ -12,6 +12,15 @@ This changelog follows the project's lineage: **Comfortable Mexican Sofa → Com
 
 ## [Unreleased]
 
+### Added
+
+- Test Ruby 4.1 across the Rails CI matrix.
+
+### Fixed
+
+- Update the debugger and coverage tools for CI compatibility and security.
+- Let all Rails CI jobs finish when one fails.
+
 ## [v4.7.1] - 2026-12-23
 
 ### Security

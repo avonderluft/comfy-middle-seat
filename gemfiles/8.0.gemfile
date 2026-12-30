@@ -9,7 +9,7 @@ gem 'rails', '~> 8.0.1'
 
 group :development, :test do
   gem 'autoprefixer-rails', '~> 10.4.16.0'
-  gem 'byebug',             '~> 11.1.0', platforms: %i[mri mingw x64_mingw]
+  gem 'byebug',             '~> 13.0.0', platforms: %i[mri mingw x64_mingw]
   gem 'image_processing',   '>= 2.3.1'
   gem 'propshaft',          '~> 1.1.0'
   gem 'sqlite3',            '>= 2.1'
